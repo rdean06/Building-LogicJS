@@ -5,8 +5,8 @@
 // Commit 3: "refactored variable names for clarity"
 
 
-for (let i = 1; i <= 20; i++) {
-  if (i % 2 === 0) {
-    console.log(i);
-  }
+// exspected output: 2,4,6,8,10,12,14,16,18,20
+
+for (let evenNumber = 2; evenNumber <= 20; evenNumber += 2) {
+  console.log(evenNumber);
 }
